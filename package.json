@@ -1,0 +1,23 @@
+{
+  "name": "pokefanicon-hub-chat-manager",
+  "version": "3.0.0",
+  "description": "PokeFanIconZ Hub's Chat Manager — plain text, AI images, custom timers, staff countdown channel",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "@discordjs/rest": "^2.4.0",
+    "discord-api-types": "^0.37.97"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "@types/node": "^22.10.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
