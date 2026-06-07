@@ -19,11 +19,11 @@ import {
   handleHelp,
 } from "./commands.js";
 
-const TOKEN = process.env.DISCORD_BOT_TOKEN;
-const CLIENT_ID = process.env.DISCORD_CLIENT_ID;
+const TOKEN = process.env.BOT_TOKEN;
+const CLIENT_ID = process.env.CLIENT_ID;
 
 if (!TOKEN || !CLIENT_ID) {
-  console.error("❌ Missing DISCORD_BOT_TOKEN or DISCORD_CLIENT_ID environment variables.");
+  console.error("❌ Missing BOT_TOKEN or CLIENT_ID environment variables.");
   process.exit(1);
 }
 
