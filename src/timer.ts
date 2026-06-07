@@ -1,7 +1,7 @@
 import { Client, TextChannel } from "discord.js";
 import { getConfig, updateConfig } from "./config.js";
-import { getRandomFact, getRandomCategory } from "./facts.js";
-import type { FactCategory } from "./facts.js";
+import { getRandomFact, getRandomCategory } from "./config.js";
+import type { FactCategory } from "./config.js";
 import { buildPingMessage } from "./messages.js";
 import { notifyStaff } from "./staffNotify.js";
 

@@ -1,4 +1,4 @@
-import type { FactCategory } from "./facts.js";
+import type { FactCategory } from "./config.js";
 
 const categoryPrompts: Record<FactCategory, string> = {
   funny:   "cute cartoon animal shocked expression comedy meme colorful vibrant funny",
