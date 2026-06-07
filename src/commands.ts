@@ -12,7 +12,7 @@ import {
   getRandomCategory,
   categoryLabels,
   type FactCategory,
-} from "./facts.js";
+} from "./config.js";
 import { buildPingMessage, buildStatusText } from "./messages.js";
 import { generateCategoryImage } from "./imageGen.js";
 import { scheduleTimer, clearTimer } from "./timer.js";

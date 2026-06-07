@@ -1,6 +1,6 @@
 import { AttachmentBuilder } from "discord.js";
-import type { FactCategory } from "./facts.js";
-import { categoryLabels } from "./facts.js";
+import type { FactCategory } from "./config.js";
+import { categoryLabels } from "./config.js";
 import { generateCategoryImage } from "./imageGen.js";
 
 const deadChatOpeners = [

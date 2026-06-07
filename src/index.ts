@@ -5,6 +5,7 @@ import {
   REST,
   Routes,
   ChatInputCommandInteraction,
+  MessageFlags,
 } from "discord.js";
 import { commandData } from "./commands.js";
 import {
@@ -64,7 +65,7 @@ async function main(): Promise<void> {
       }
     } catch (err) {
       console.error(`Error handling /${cmd.commandName}:`, err);
-      const msg = { content: "❌ Something went wrong. Please try again.", flags: 64 as const };
+      const msg = { content: "❌ Something went wrong. Please try again.", flags: MessageFlags.Ephemeral };
       if (cmd.deferred || cmd.replied) {
         await cmd.editReply(msg).catch(() => {});
       } else {
